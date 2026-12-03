@@ -220,6 +220,37 @@ Sablewave Patrol: Sci-Fi RPG for Android (Huawei AppGallery) is a tactical squad
 
 Spirelure: Monster RPG for Android (Huawei AppGallery) is a fishing-style game where a lure-keeper catches spirit creatures from a sea of mist. It is account-free and has no in-app purchases; progress stays on the device. It shows one non-personalised banner advertisement through Huawei Petal Ads.
 
+
+## WorksBien Windows utilities
+
+### Action Camera Import & Backup
+
+- [Privacy Policy](https://lrodeveloperr.github.io/privacy-policy/action-camera-import/privacy/)
+- [Support and local data removal](https://lrodeveloperr.github.io/privacy-policy/action-camera-import/support/)
+
+Account-free Windows camera-media importer with local checksum verification, an optional one-time Pro add-on, and no advertising or tracking.
+
+### Bank Statement PDF Converter
+
+- [Privacy Policy](https://lrodeveloperr.github.io/privacy-policy/bank-statement-pdf-converter/privacy/)
+- [Support and local data removal](https://lrodeveloperr.github.io/privacy-policy/bank-statement-pdf-converter/support/)
+
+Local-first Windows statement preview, reconciliation and CSV/QBO conversion utility with an optional one-time Pro add-on and no advertising or tracking.
+
+### OBD2 Diagnostics
+
+- [Privacy Policy](https://lrodeveloperr.github.io/privacy-policy/obd2-diagnostics/privacy/)
+- [Support and local data removal](https://lrodeveloperr.github.io/privacy-policy/obd2-diagnostics/support/)
+
+Local-first Windows ELM327 diagnostic utility with an optional one-time Pro add-on and no advertising or tracking.
+
+### Exact Video Trimmer
+
+- [Privacy Policy](https://lrodeveloperr.github.io/privacy-policy/exact-video-trimmer/privacy/)
+- [Support and local data removal](https://lrodeveloperr.github.io/privacy-policy/exact-video-trimmer/support/)
+
+Local Windows video trimming with bundled FFmpeg components, an optional one-time Pro add-on, and no advertising or tracking.
+
 ## Contact
 
 For questions about a particular app, identify the app and platform when emailing [lrodeveloperr@gmail.com](mailto:lrodeveloperr@gmail.com). Do not send passwords, payment-card details or confidential operational records.
