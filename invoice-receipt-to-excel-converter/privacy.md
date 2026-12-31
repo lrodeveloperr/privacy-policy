@@ -1,5 +1,5 @@
 ---
-title: Invoice & Receipt to Excel Converter — Privacy Policy
+title: Invoice Matching for Purchase Orders — Privacy Policy
 permalink: /invoice-receipt-to-excel-converter/privacy/
 lang: en
 ---
@@ -9,26 +9,24 @@ a { color:#0759b8; } h1,h2 { line-height:1.25; color:#0b2345; } .meta { color:#5
 @media(prefers-color-scheme:dark){body{color:#e8edf5;background:#111827}h1,h2{color:#f5f8fc}a{color:#82b7ff}.meta{color:#b8c3d4}.notice{background:#1d2a3a}}
 </style>
 
-# Invoice & Receipt to Excel Converter — Privacy Policy
+# Invoice Matching for Purchase Orders
 
-<p class="meta"><strong>Publisher:</strong> WorksBien Studios Inc., Ontario, Canada<br><strong>Effective:</strong> 7 December 2026</p>
+## Privacy policy
 
-Invoice & Receipt to Excel Converter is an account-free, local-first Windows app. It has no advertising, behavioural analytics, tracking SDK, developer-operated cloud service, or third-party crash-reporting SDK.
+WorksBien Studios Inc. · Ontario, Canada · Updated 31 December 2026
 
-## Local document processing
+### Documents on your Windows PC
 
-The app opens documents only after you select them. Windows OCR and local parsing read invoice or receipt text and extract fields on your PC. You can review and edit the result before creating an Excel workbook at a location you choose. The app does not upload source documents, extracted text, supplier details, totals, tax data, or exported workbooks to WorksBien Studios Inc.
+The app reads the invoice PDFs, photos, supplier details and purchase order spreadsheets you select or type. Windows OCR and the matching logic run on your PC. The billing service does not receive these files, the extracted invoice text, matching results or workbook contents. No advertising or behavioral analytics are built into the app.
 
-## Purchases
+The working batch is held in memory. Clear it or close the app when finished. You control where you save exports. Files in folders you synchronize may be copied by your own storage provider. Uninstalling the app leaves your documents and any exports in place.
 
-The app uses Microsoft Store services to check or sell optional monthly and annual subscriptions that unlock export. Microsoft may process account, licence and transaction information under Microsoft's privacy terms. WorksBien Studios Inc. does not receive your payment-card details through the app.
+### Subscription and recovery
 
-## Retention and deletion
+To start or verify export access, the app sends an app identifier, a request type and a random access code to the WorksBien billing service hosted on Cloudflare over HTTPS. Network providers also process connection information such as IP addresses for delivery and abuse prevention. Your private code is kept in Windows Credential Manager. The billing service uses a derived reference and stores checkout and subscription identifiers to verify access and avoid duplicate orders. These records are kept as needed to manage the subscription, address disputes and satisfy applicable recordkeeping obligations.
 
-The app does not create a publisher account or remote copy of your files. Source documents and exported workbooks remain where you placed them until you delete them. Uninstalling the app does not delete files saved outside the app.
+Stripe Managed Payments handles checkout in the browser. Stripe and its merchant of record may collect payment details, email address, location and tax information under the [Stripe privacy policy](https://stripe.com/privacy). The app does not ask for a payment card number. Microsoft handles Store downloads and voluntary ratings under the [Microsoft privacy statement](https://privacy.microsoft.com/privacystatement).
 
-<p class="notice"><strong>Security note:</strong> Review OCR results before relying on an export and protect any financial documents using appropriate Windows permissions and encryption.</p>
+### Your choices
 
-## Contact
-
-Privacy questions: [lrodeveloperr@gmail.com](mailto:lrodeveloperr@gmail.com). Identify the app and Windows version; do not email unredacted invoices, receipts, account numbers, passwords, or payment-card details.
+Contact [info@worksbienstudios.com](mailto:info@worksbienstudios.com) for questions or to request access, correction or deletion of personal information. Identify the app and explain the issue. Please omit financial documents, private access codes and payment details. Billing providers may retain records as required by law. You can [manage your subscription](https://app.link.com/) separately.

@@ -1,5 +1,5 @@
 ---
-title: Invoice & Receipt to Excel Converter — Support
+title: Invoice Matching for Purchase Orders — Support
 permalink: /invoice-receipt-to-excel-converter/support/
 lang: en
 ---
@@ -9,18 +9,22 @@ a { color:#0759b8; } h1,h2 { line-height:1.25; color:#0b2345; } .meta { color:#5
 @media(prefers-color-scheme:dark){body{color:#e8edf5;background:#111827}h1,h2{color:#f5f8fc}a{color:#82b7ff}.meta{color:#b8c3d4}.notice{background:#1d2a3a}}
 </style>
 
-# Invoice & Receipt to Excel Converter — Support
+# Invoice Matching for Purchase Orders
 
-<p class="meta"><strong>Publisher:</strong> WorksBien Studios Inc.<br><strong>Updated:</strong> 7 December 2026</p>
+## Getting started
 
-## Supported workflow
+Save the order template, then fill in Supplier, Currency, PO, SKU, Quantity and Unit price. Put open quantities in the first sheet of an XLSX workbook or in a UTF-8 CSV. Use one row per supplier, currency, order and item combination. Keep identifiers with leading zeros as text.
 
-Select invoice or receipt documents, let Windows OCR process them locally, review and correct the extracted fields, then export an Excel workbook. OCR quality depends on scan clarity and the installed Windows OCR language packs.
+Add invoices or receipt photos. Windows OCR requires an installed recognition language and a readable file. Check each line against the original, including any tax, discounts and shipping fees. Correct or enter lines manually if recognition is incomplete.
 
-## Subscription and export
+Specify multiple order numbers separated by commas when one invoice line uses up those orders. Enter separate rows for partial quantities. Unresolved lines and duplicate bills need review. Net price differences exclude unpriced rows and are grouped by currency.
 
-Document processing and review are available before purchase. A Microsoft Store monthly or annual subscription unlocks usable Excel export. Licence, billing, renewal, cancellation and refund handling are provided by Microsoft Store.
+## Export and billing
 
-## Get help or remove data
+Preview your own results at no charge. Select Load example to try the complete workflow with sample data. Export of your own XLSX workbook requires a recurring subscription of US$9.99 per month, tax included. Review the offer in Stripe Managed Payments before confirming. Return to the app and choose Export XLSX again after payment.
 
-Email [lrodeveloperr@gmail.com](mailto:lrodeveloperr@gmail.com) with the app name, Windows version and exact error text. Redact personal and financial information from any example. Delete source documents and exported workbooks from their folders to remove them. See the [Privacy Policy](https://lrodeveloperr.github.io/privacy-policy/invoice-receipt-to-excel-converter/privacy/).
+Save your recovery code privately using Subscription. Restore it on a new installation before starting another checkout. Manage or cancel renewal through [Link](https://app.link.com/) with the email used at checkout. Uninstalling alone does not cancel your subscription.
+
+## Help
+
+Contact [info@worksbienstudios.com](mailto:info@worksbienstudios.com) with the app version, Windows version and the error message. Omit invoices, financial information, recovery codes and passwords. Read the [privacy policy](../privacy/).
